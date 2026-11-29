@@ -42,6 +42,17 @@ button,a{-webkit-tap-highlight-color:transparent}
 @media(max-width:850px){.menu,.nav>.btn{display:none}.burger{display:block}.hero-grid,.about{grid-template-columns:1fr;gap:45px}.hero-visual{justify-self:center;width:min(440px,90%)}.portrait-tag{left:-12px}.section{padding:76px 0}.section-head{display:block}.section-head p{margin-top:16px}.collections{gap:13px}.platforms{gap:13px}.platform{padding:24px}.about-photo{max-width:420px;margin:auto}.mobile-bar{position:fixed;z-index:35;bottom:0;left:0;right:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#100810ed;border-top:1px solid var(--line2);backdrop-filter:blur(14px)}.mobile-bar .btn{padding:12px 8px;font-size:.76rem}footer{padding-bottom:110px}}
 @media(max-width:560px){:root{--wrap:calc(100% - 32px)}.hero{padding:38px 0 68px}.hero h1{font-size:clamp(3.5rem,16vw,5.2rem)}.actions{display:grid}.actions .btn{width:100%}.collections{grid-template-columns:1fr 1fr}.collection-info{left:13px;right:12px;bottom:13px}.collection-info h3{font-size:1.55rem}.collection-info p{font-size:.7rem}.collection-info b{font-size:.68rem}.platforms{grid-template-columns:1fr}.platform p,.platform ul{min-height:0}.about{gap:35px}.footer-grid{display:block}.footer-links{margin-top:20px;gap:14px}.legal{display:block}.legal span{display:block;margin:9px 0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* Editorial cover-first & platform colors */
+.magazine-first{padding-top:48px;background:radial-gradient(ellipse at 50% 0%,rgba(142,24,64,.17),transparent 65%)}
+.magazine-first .collection{border-radius:12px 12px 24px 24px;box-shadow:0 22px 48px rgba(0,0,0,.33)}
+.magazine-first .collection:before{content:"AINO PHOTOS";position:absolute;z-index:2;left:17px;right:17px;top:8px;text-align:center;font:500 clamp(1.1rem,2.3vw,2rem) var(--serif);letter-spacing:.14em;color:white;text-shadow:0 2px 12px #0009;pointer-events:none}
+.magazine-first .collection-info{padding-top:8px}
+.btn[data-out="fanvue"]{background:#28d956;border:1px solid #28d956;color:#09230f;box-shadow:0 8px 28px #10b63d33}
+.btn[data-out="fanvue"]:hover{background:#47ec72;border-color:#47ec72;box-shadow:0 10px 32px #10b63d55;color:#09230f}
+.btn[data-out="privacy"]{background:#fa851c;border:1px solid #fa851c;color:#261003;box-shadow:0 8px 28px #fa851c29}
+.btn[data-out="privacy"]:hover{background:#ffa045;border-color:#ffa045;color:#261003}
+@media(max-width:560px){.magazine-first{padding-top:30px}.magazine-first .collection:before{font-size:clamp(.8rem,4vw,1.3rem);letter-spacing:.08em;top:7px}}
 </style>
 </head>
 <body class="lock">
@@ -63,6 +74,14 @@ button,a{-webkit-tap-highlight-color:transparent}
 </div></header>
 <nav class="mobile-menu" id="mobileMenu" aria-label="Menu móvel" aria-hidden="true"><a href="#colecoes">Coleções</a><a href="#sobre">Sobre</a><a href="#encontrar">Onde me encontrar</a><button id="closeMenu" type="button">Fechar</button></nav>
 <main>
+<section class="section magazine-first" id="colecoes"><div class="wrap">
+ <div class="section-head"><div><span class="eyebrow">Um universo em capítulos</span><h2>Minhas <em>revistas</em></h2></div><p>Três edições editoriais em destaque. Escolha uma capa e conheça os perfis oficiais da Aino.</p></div>
+ <div class="collections">
+  <a class="collection" href="https://www.fanvue.com/aino_lehtonen_6202" data-out="fanvue" data-section="colecao-silk"><img src="assets/capa-1.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa da coleção Silk Morning"><div class="collection-info"><small>Editorial · publicado</small><h3>Silk Morning</h3><p>Cetim vinho, luz de manhã e uma dose de timidez.</p><b>Ver nos meus perfis ↗</b></div></a>
+  <a class="collection" href="https://www.fanvue.com/aino_lehtonen_6202" data-out="fanvue" data-section="colecao-midnight"><img src="assets/capa-4.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa da coleção Midnight Blue"><div class="collection-info"><small>Editorial · publicado</small><h3>Midnight Blue</h3><p>Azul profundo, conforto e momentos descontraídos.</p><b>Ver nos meus perfis ↗</b></div></a>
+  <a class="collection" href="https://www.fanvue.com/aino_lehtonen_6202" data-out="fanvue" data-section="colecao-blush"><img src="assets/capa-3.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa da coleção Blush"><div class="collection-info"><small>Editorial · publicado</small><h3>Blush</h3><p>Rosa suave, cetim e delicadeza sem pressa.</p><b>Ver nos meus perfis ↗</b></div></a>
+ </div>
+</div></section>
 <section class="hero" id="inicio"><div class="wrap hero-grid">
  <div><span class="eyebrow">Conheça Aino Lehtonen</span>
   <h1>Um pouco de <em>mistério.</em><br> Muito de atitude.</h1>
@@ -76,18 +95,10 @@ button,a{-webkit-tap-highlight-color:transparent}
  <div class="hero-visual"><div class="portrait"><img src="assets/aino-07.webp" alt="Aino Lehtonen em editorial de cetim vinho" fetchpriority="high" decoding="async" width="720" height="960"></div><div class="portrait-tag"><small>Seu próximo universo</small><b>Aino Lehtonen</b></div></div>
 </div></section>
 <div class="band" aria-hidden="true">Elegância <span>✦</span> atitude <span>✦</span> imaginação <span>✦</span> Aino Lehtonen</div>
-<section class="section" id="colecoes"><div class="wrap">
- <div class="section-head"><div><span class="eyebrow">Um universo em capítulos</span><h2>Conheça minhas <em>coleções</em></h2></div><p>Três editoriais já publicados para você conhecer um pouco da minha estética. Toque em uma capa para encontrar os perfis oficiais.</p></div>
- <div class="collections">
-  <a class="collection" href="https://www.fanvue.com/aino_lehtonen_6202" data-out="fanvue" data-section="colecao-silk"><img src="assets/capa-1.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa da coleção Silk Morning"><div class="collection-info"><small>Editorial · publicado</small><h3>Silk Morning</h3><p>Cetim vinho, luz de manhã e uma dose de timidez.</p><b>Ver nos meus perfis ↗</b></div></a>
-  <a class="collection" href="https://www.fanvue.com/aino_lehtonen_6202" data-out="fanvue" data-section="colecao-midnight"><img src="assets/capa-4.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa da coleção Midnight Blue"><div class="collection-info"><small>Editorial · publicado</small><h3>Midnight Blue</h3><p>Azul profundo, conforto e momentos descontraídos.</p><b>Ver nos meus perfis ↗</b></div></a>
-  <a class="collection" href="https://www.fanvue.com/aino_lehtonen_6202" data-out="fanvue" data-section="colecao-blush"><img src="assets/capa-3.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa da coleção Blush"><div class="collection-info"><small>Editorial · publicado</small><h3>Blush</h3><p>Rosa suave, cetim e delicadeza sem pressa.</p><b>Ver nos meus perfis ↗</b></div></a>
- </div>
-</div></section>
 <section class="section" id="encontrar" style="background:linear-gradient(180deg,#12080f,#0d070c)">
  <div class="wrap"><div class="section-head"><div><span class="eyebrow">Escolha sua plataforma</span><h2>Onde me <em>encontrar</em></h2></div><p>Os conteúdos e publicações ficam nas minhas plataformas oficiais. Escolha a que funciona melhor para você.</p></div>
  <div class="platforms">
-  <article class="platform"><div class="mark">Fanvue</div><h3 class="serif" style="font-size:1.7rem">Meu perfil internacional</h3><p>Uma plataforma internacional para acompanhar meus conteúdos e coleções, com cobrança em dólar.</p><ul><li>Assinatura: US$ 11,99/mês</li><li>Plano trimestral com 15% de desconto</li><li>Packs e conteúdos especiais disponíveis no perfil</li></ul><a class="btn btn-primary" data-out="fanvue" data-section="cartao-fanvue" href="https://www.fanvue.com/aino_lehtonen_6202" target="_blank" rel="noopener">Me ver na Fanvue ↗</a></article>
+  <article class="platform"><div class="mark">Fanvue</div><h3 class="serif" style="font-size:1.7rem">Meu perfil internacional</h3><p>Perfil internacional: opção de seguir gratuitamente e acesso a conteúdos pagos conforme as condições mostradas na Fanvue.</p><ul><li>É possível seguir o perfil gratuitamente; conteúdos especiais podem ser pagos</li><li>Assinatura paga anunciada: US$ 11,99/mês (confirme o valor no perfil)</li><li>Plano trimestral com 15% de desconto</li><li>Packs e conteúdos especiais disponíveis no perfil</li></ul><a class="btn btn-primary" data-out="fanvue" data-section="cartao-fanvue" href="https://www.fanvue.com/aino_lehtonen_6202" target="_blank" rel="noopener">Me ver na Fanvue ↗</a></article>
   <article class="platform"><div class="mark">Privacy</div><h3 class="serif" style="font-size:1.7rem">Minha opção brasileira</h3><p>Uma plataforma brasileira, com opções de pagamento em reais e meios locais.</p><ul><li>Pagamento em reais (R$)</li><li>Pix e cartão, conforme opções da plataforma</li><li>Packs publicados no perfil</li></ul><a class="btn btn-ghost" data-out="privacy" data-section="cartao-privacy" href="https://privacy.com.br/profile/Aino_Lehtonen_" target="_blank" rel="noopener">Me ver na Privacy ↗</a></article>
  </div>
 </div></section>
@@ -104,7 +115,7 @@ button,a{-webkit-tap-highlight-color:transparent}
  <div class="faq">
   <details><summary>A Aino é uma pessoa real?</summary><p>Não. Aino Lehtonen é uma modelo virtual, uma personagem criada com inteligência artificial. Isso é informado de forma transparente em todo o site.</p></details>
   <details><summary>Onde vejo os packs e conteúdos?</summary><p>Os conteúdos são publicados nos perfis oficiais da Aino na Fanvue e na Privacy. Este site funciona como uma vitrine e não realiza vendas diretas.</p></details>
-  <details><summary>Qual é a diferença entre Fanvue e Privacy?</summary><p>A Fanvue é uma plataforma internacional com cobrança em dólar. A Privacy é brasileira e oferece opções de pagamento em reais. Consulte cada perfil para conferir valores e meios de pagamento atualizados.</p></details>
+  <details><summary>Qual é a diferença entre Fanvue e Privacy?</summary><p>Na Fanvue é possível seguir o perfil gratuitamente, mas conteúdos e assinaturas podem ser pagos em dólar. A Privacy é brasileira e oferece opções de pagamento em reais. Consulte cada perfil para conferir valores e meios de pagamento atualizados.</p></details>
   <details><summary>O site tem nudez?</summary><p>Não. AINO PHOTOS apresenta editoriais sensuais com figurinos, sem nudez.</p></details>
  </div>
 </div></section>
