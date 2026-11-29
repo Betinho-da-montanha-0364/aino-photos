@@ -27,7 +27,7 @@ const CONFIG = {
   utm: { source: 'ainophotos', medium: 'site' }
 };
 ```
-Cada link recebe `utm_source`, `utm_medium` e `utm_campaign` conforme a seção de origem.
+Os links da Fanvue recebem `utm_source`, `utm_medium` e `utm_campaign` conforme a seção de origem. O link da Privacy permanece no endereço canônico, sem parâmetros, porque não foi possível validar externamente se a plataforma preserva parâmetros de campanha.
 
 ## Regras editoriais
 - Sem nudez.
