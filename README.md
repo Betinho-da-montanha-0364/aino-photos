@@ -54,3 +54,15 @@ Alterações devem ser feitas na branch `main`. O site é servido pelo GitHub Pa
 - Botões de Fanvue em verde e Privacy em laranja.
 - Texto da Fanvue distingue seguir gratuitamente de conteúdo pago; conferir valores e condições no perfil.
 - Os arquivos fotográficos atuais permanecem inalterados; troca da foto da Privacy e substituição da imagem com enquadramento problemático exigem publicação de novas imagens no repositório.
+
+## Execução de 29/11/2026 — pedidos do proprietário
+- ✅ Revistas (Silk Morning, Midnight Blue, Blush) colocadas como primeira seção do site, com masthead editorial AINO PHOTOS. Commit `2d09926`.
+- ✅ Fanvue com botões verdes; Privacy com botões laranja. Mesmo commit.
+- ✅ Texto explica o ato de seguir grátis na Fanvue sem confundir com assinatura paga.
+- ✅ Foto principal de enquadramento problemático substituída por foto existente `assets/aino-02.webp`, na qual as duas pernas são visíveis. Commit `e0b8846`. A nova imagem gerada durante o atendimento não foi incorporada ao repositório.
+- ✅ Site estático gratuito criado no Render: https://aino-photos.onrender.com/ ; implantação do commit `e0b8846` confirmada `live` (`dep-dc6ac017lnhs73egtmj0`). GitHub Pages preservado como fallback.
+- ✅ URL canonical, Open Graph e navegação revistas ajustados; commits `dff3789` e `703656a` no README.
+- ✅ Endereços oficiais Instagram/Facebook já constam no rodapé do site; instruções de bio/link foram preparadas em `SOCIAIS.md` (repositório de coordenação).
+- ⚠️ Foto na seção **Sobre** continua `assets/aino-06.webp`: a foto exata do perfil Privacy não pôde ser obtida de forma verificável; **não afirmar que foi substituída**.
+- ⚠️ As contas do Instagram e Facebook **não foram alteradas**: publicar os links/bios exige autorização de sessão na respectiva plataforma. TikTok ficou com Claude.
+- ⚠️ O novo layout passou por verificação estática do código e o Render confirmou deploy, mas não foi possível realizar inspeção visual externa por navegador nesta execução.
