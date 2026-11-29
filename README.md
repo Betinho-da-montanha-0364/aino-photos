@@ -66,3 +66,13 @@ Alterações devem ser feitas na branch `main`. O site é servido pelo GitHub Pa
 - ⚠️ Foto na seção **Sobre** continua `assets/aino-06.webp`: a foto exata do perfil Privacy não pôde ser obtida de forma verificável; **não afirmar que foi substituída**.
 - ⚠️ As contas do Instagram e Facebook **não foram alteradas**: publicar os links/bios exige autorização de sessão na respectiva plataforma. TikTok ficou com Claude.
 - ⚠️ O novo layout passou por verificação estática do código e o Render confirmou deploy, mas não foi possível realizar inspeção visual externa por navegador nesta execução.
+
+## Estante de revistas — 29/11/2026
+- Oito capas reais recuperadas de `assets/capa-1.webp` a `assets/capa-8.webp`, com molduras e diagramação editorial responsiva.
+- **Todos os oito cartões de capa** direcionam para `https://privacy.com.br/profile/Aino_Lehtonen_` (sem UTM na Privacy).
+- Nomes verificados: Silk Morning (capa-1), Blush (capa-3), Midnight Blue (capa-4), Rouge (capa-7, coleção planejada).
+- Capas 2, 5, 6, 8 identificadas como **Arquivo** até obter título oficial confirmado; não anunciar publicações inexistentes na Privacy.
+- Referência estilística consultada: PDF de acervo SIGNATURE REALISM, entrada 061 `VINTAGE WINDOW LOUNGE` (luz de janela, anatomia e microtextura). A identidade deve sempre vir da Aino oficial.
+- Uma nova imagem exclusiva sem marca d'água foi gerada na conversa, mas **NÃO foi enviada ao GitHub** porque não houve mecanismo confirmado para upload binário de imagens neste fluxo. As fotos hero e Sobre continuam as anteriores, ainda marcadas JANNE PRÉVIA.
+- Revisão do site: commit `3c5030815c7d77fbf2f0615cbc93ab225c41f2fa`; Render deploy `dep-dc6aloui0phs738bf3ag` confirmado **live**.
+- Pendência: colocar as duas novas imagens exclusivas no repositório após aprovação visual e disponibilidade de upload, com revisão de dimensões/qualidade. Não afirmar substituição antes de verificar o HTML e arquivos binários.
