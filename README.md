@@ -39,3 +39,18 @@ Os links da Fanvue recebem `utm_source`, `utm_medium` e `utm_campaign` conforme 
 
 ## Publicação
 Alterações devem ser feitas na branch `main`. O site é servido pelo GitHub Pages.
+
+## Endereço público para redes sociais
+- Principal: https://aino-photos.onrender.com/ — site estático gratuito no Render, conectado à branch main com publicação automática.
+- Alternativo: https://betinho-da-montanha-0364.github.io/aino-photos/ — GitHub Pages preservado.
+- O HTML define canonical e OG para o endereço do Render; não divulgar o endereço alternativo em novas bios, salvo indisponibilidade.
+- Instagram oficial: https://www.instagram.com/ainolehtonen77/
+- Facebook oficial: https://www.facebook.com/profile.php?id=61597150377355
+- TikTok: a cargo do Claude.
+
+## Atualização editorial em 29/11/2026
+- As revistas Silk Morning, Midnight Blue e Blush aparecem antes da seção de apresentação.
+- O layout de capas ganhou masthead editorial AINO PHOTOS.
+- Botões de Fanvue em verde e Privacy em laranja.
+- Texto da Fanvue distingue seguir gratuitamente de conteúdo pago; conferir valores e condições no perfil.
+- Os arquivos fotográficos atuais permanecem inalterados; troca da foto da Privacy e substituição da imagem com enquadramento problemático exigem publicação de novas imagens no repositório.
