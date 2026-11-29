@@ -172,6 +172,67 @@ footer{background:#14050b;border-top-color:#9a344d77}
   .hero .portrait{border-width:4px;outline-offset:2px}
   .hero .portrait img{transform:scale(.9)}
 }
+
+/* MOLDURAS EDITORIAIS V2 — visíveis e trabalhadas em todas as oito revistas.
+   Prata acetinada + rubi/bordô; elementos CSS sobre os assets originais. */
+.magazine-grid{gap:28px}
+.magazine-grid .magazine-cover{
+  box-sizing:border-box;
+  border:8px solid #9c8c94;
+  border-image:linear-gradient(137deg,#d6cdd0 0%,#76636d 17%,#f1e2e1 30%,#715966 48%,#e4c4ca 67%,#6b4658 86%,#c6b5ba 100%) 1;
+  border-radius:0;
+  outline:3px solid #6e1934;
+  outline-offset:3px;
+  box-shadow:0 0 0 7px #1e050e,0 0 0 9px #b65b70,0 0 0 10px #ead0d1,0 20px 46px #000a;
+  overflow:hidden;
+  transition:transform .24s ease,filter .24s ease;
+}
+.magazine-grid .magazine-cover:hover,.magazine-grid .magazine-cover:focus-visible{
+  transform:translateY(-5px);
+  box-shadow:0 0 0 7px #250812,0 0 0 9px #f091a3,0 0 0 10px #ffdcde,0 28px 54px #000b;
+}
+.magazine-grid .magazine-cover .magazine-frame{
+  position:absolute;inset:8px;z-index:5;pointer-events:none;
+  border:2px solid rgba(253,232,229,.9);
+  box-shadow:inset 0 0 0 4px rgba(52,6,23,.62),inset 0 0 0 6px rgba(224,147,165,.78),0 0 0 2px rgba(58,5,21,.58);
+}
+.magazine-grid .magazine-frame .corner{
+  position:absolute;width:34px;height:34px;z-index:2;
+  border-color:#f3d9d9;border-style:solid;filter:drop-shadow(0 1px 2px #350612);
+}
+.magazine-grid .magazine-frame .tl{top:7px;left:7px;border-width:3px 0 0 3px}
+.magazine-grid .magazine-frame .tr{top:7px;right:7px;border-width:3px 3px 0 0}
+.magazine-grid .magazine-frame .bl{bottom:7px;left:7px;border-width:0 0 3px 3px}
+.magazine-grid .magazine-frame .br{bottom:7px;right:7px;border-width:0 3px 3px 0}
+.magazine-grid .magazine-frame .corner:after{
+  content:"";position:absolute;width:7px;height:7px;
+  background:#eea9ba;border:1px solid #fff0eb;transform:rotate(45deg);
+  box-shadow:0 0 9px #af405d;
+}
+.magazine-grid .magazine-frame .tl:after{top:-5px;left:25px}
+.magazine-grid .magazine-frame .tr:after{top:-5px;right:25px}
+.magazine-grid .magazine-frame .bl:after{bottom:-5px;left:25px}
+.magazine-grid .magazine-frame .br:after{bottom:-5px;right:25px}
+.magazine-grid .magazine-cover:before{top:13px;left:18px;right:18px;z-index:6}
+.magazine-grid .magazine-cover .magazine-edition{z-index:7;right:24px;top:78px}
+.magazine-grid .magazine-cover .collection-info{z-index:6;bottom:27px;left:24px;right:24px}
+@media(max-width:850px){.magazine-grid{gap:22px}}
+@media(max-width:520px){
+ .magazine-grid{gap:17px}
+ .magazine-grid .magazine-cover{border-width:5px;outline-width:2px;outline-offset:2px;box-shadow:0 0 0 4px #1e050e,0 0 0 6px #b65b70,0 0 0 7px #ead0d1,0 15px 28px #0009}
+ .magazine-grid .magazine-cover .magazine-frame{inset:4px;border-width:1px;box-shadow:inset 0 0 0 2px #340617aa,inset 0 0 0 3px #e093a5a9}
+ .magazine-grid .magazine-frame .corner{width:19px;height:19px}
+ .magazine-grid .magazine-frame .tl,.magazine-grid .magazine-frame .tr{top:4px}
+ .magazine-grid .magazine-frame .bl,.magazine-grid .magazine-frame .br{bottom:4px}
+ .magazine-grid .magazine-frame .tl,.magazine-grid .magazine-frame .bl{left:4px}
+ .magazine-grid .magazine-frame .tr,.magazine-grid .magazine-frame .br{right:4px}
+ .magazine-grid .magazine-frame .corner:after{width:4px;height:4px}
+ .magazine-grid .magazine-frame .tl:after,.magazine-grid .magazine-frame .bl:after{left:13px}
+ .magazine-grid .magazine-frame .tr:after,.magazine-grid .magazine-frame .br:after{right:13px}
+ .magazine-grid .magazine-cover:before{top:7px;left:9px;right:9px}
+ .magazine-grid .magazine-cover .magazine-edition{top:49px;right:12px}
+ .magazine-grid .magazine-cover .collection-info{bottom:14px;left:12px;right:11px}
+}
 </style>
 </head>
 <body class="lock">
@@ -208,14 +269,14 @@ footer{background:#14050b;border-top-color:#9a344d77}
 <section class="section magazine-first" id="colecoes"><div class="wrap">
  <div class="section-head"><div><span class="eyebrow">Um universo em capítulos</span><h2>Minhas <em>revistas</em></h2></div><p>Oito capas do acervo editorial da Aino. Toque em qualquer edição para abrir seu perfil na Privacy. A disponibilidade de cada coleção deve ser confirmada na plataforma.</p></div>
  <div class="collections magazine-grid" aria-label="Capas da Aino Photos">
-  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-blush" target="_blank" rel="noopener" aria-label="Blush: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-3.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Blush"><span class="magazine-edition">VOL. 01</span><div class="collection-info"><small>Editorial • Coleção conhecida</small><h3>Blush</h3><p>Cetim rosa</p><b>Ver na Privacy ↗</b></div></a>
-  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-midnight-blue" target="_blank" rel="noopener" aria-label="Midnight Blue: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-4.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Midnight Blue"><span class="magazine-edition">VOL. 02</span><div class="collection-info"><small>Editorial • Coleção conhecida</small><h3>Midnight Blue</h3><p>Azul noturno</p><b>Ver na Privacy ↗</b></div></a>
-<a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-silk-morning" target="_blank" rel="noopener" aria-label="Silk Morning: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-1.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Silk Morning"><span class="magazine-edition">VOL. 03</span><div class="collection-info"><small>Editorial • Coleção conhecida</small><h3>Silk Morning</h3><p>Cetim vinho</p><b>Ver na Privacy ↗</b></div></a>
-  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-rouge" target="_blank" rel="noopener" aria-label="Rouge: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-7.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Rouge"><span class="magazine-edition">VOL. 04</span><div class="collection-info"><small>Capa de coleção planejada</small><h3>Rouge</h3><p>Robe vinho</p><b>Ver na Privacy ↗</b></div></a>
-  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-arquivo-05" target="_blank" rel="noopener" aria-label="Arquivo 05: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-5.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Arquivo 05"><span class="magazine-edition">VOL. 05</span><div class="collection-info"><small>Capa do acervo • verificar publicação</small><h3>Arquivo 05</h3><p>Cetim claro</p><b>Ver na Privacy ↗</b></div></a>
-  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-arquivo-02" target="_blank" rel="noopener" aria-label="Arquivo 02: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-2.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Arquivo 02"><span class="magazine-edition">VOL. 06</span><div class="collection-info"><small>Capa do acervo • verificar publicação</small><h3>Arquivo 02</h3><p>Renda preta</p><b>Ver na Privacy ↗</b></div></a>
-  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-arquivo-08" target="_blank" rel="noopener" aria-label="Arquivo 08: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-8.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Arquivo 08"><span class="magazine-edition">VOL. 07</span><div class="collection-info"><small>Capa do acervo • verificar publicação</small><h3>Arquivo 08</h3><p>Renda escura</p><b>Ver na Privacy ↗</b></div></a>
-  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-arquivo-06" target="_blank" rel="noopener" aria-label="Arquivo 06: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-6.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Arquivo 06"><span class="magazine-edition">VOL. 08</span><div class="collection-info"><small>Capa do acervo • verificar publicação</small><h3>Arquivo 06</h3><p>Editorial noturno</p><b>Ver na Privacy ↗</b></div></a>
+  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-blush" target="_blank" rel="noopener" aria-label="Blush: abrir perfil oficial da Aino na Privacy"><span class="magazine-frame" aria-hidden="true"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i></span><img src="assets/capa-3.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Blush"><span class="magazine-edition">VOL. 01</span><div class="collection-info"><small>Editorial • Coleção conhecida</small><h3>Blush</h3><p>Cetim rosa</p><b>Ver na Privacy ↗</b></div></a>
+  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-midnight-blue" target="_blank" rel="noopener" aria-label="Midnight Blue: abrir perfil oficial da Aino na Privacy"><span class="magazine-frame" aria-hidden="true"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i></span><img src="assets/capa-4.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Midnight Blue"><span class="magazine-edition">VOL. 02</span><div class="collection-info"><small>Editorial • Coleção conhecida</small><h3>Midnight Blue</h3><p>Azul noturno</p><b>Ver na Privacy ↗</b></div></a>
+<a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-silk-morning" target="_blank" rel="noopener" aria-label="Silk Morning: abrir perfil oficial da Aino na Privacy"><span class="magazine-frame" aria-hidden="true"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i></span><img src="assets/capa-1.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Silk Morning"><span class="magazine-edition">VOL. 03</span><div class="collection-info"><small>Editorial • Coleção conhecida</small><h3>Silk Morning</h3><p>Cetim vinho</p><b>Ver na Privacy ↗</b></div></a>
+  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-rouge" target="_blank" rel="noopener" aria-label="Rouge: abrir perfil oficial da Aino na Privacy"><span class="magazine-frame" aria-hidden="true"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i></span><img src="assets/capa-7.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Rouge"><span class="magazine-edition">VOL. 04</span><div class="collection-info"><small>Capa de coleção planejada</small><h3>Rouge</h3><p>Robe vinho</p><b>Ver na Privacy ↗</b></div></a>
+  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-arquivo-05" target="_blank" rel="noopener" aria-label="Arquivo 05: abrir perfil oficial da Aino na Privacy"><span class="magazine-frame" aria-hidden="true"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i></span><img src="assets/capa-5.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Arquivo 05"><span class="magazine-edition">VOL. 05</span><div class="collection-info"><small>Capa do acervo • verificar publicação</small><h3>Arquivo 05</h3><p>Cetim claro</p><b>Ver na Privacy ↗</b></div></a>
+  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-arquivo-02" target="_blank" rel="noopener" aria-label="Arquivo 02: abrir perfil oficial da Aino na Privacy"><span class="magazine-frame" aria-hidden="true"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i></span><img src="assets/capa-2.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Arquivo 02"><span class="magazine-edition">VOL. 06</span><div class="collection-info"><small>Capa do acervo • verificar publicação</small><h3>Arquivo 02</h3><p>Renda preta</p><b>Ver na Privacy ↗</b></div></a>
+  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-arquivo-08" target="_blank" rel="noopener" aria-label="Arquivo 08: abrir perfil oficial da Aino na Privacy"><span class="magazine-frame" aria-hidden="true"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i></span><img src="assets/capa-8.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Arquivo 08"><span class="magazine-edition">VOL. 07</span><div class="collection-info"><small>Capa do acervo • verificar publicação</small><h3>Arquivo 08</h3><p>Renda escura</p><b>Ver na Privacy ↗</b></div></a>
+  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-arquivo-06" target="_blank" rel="noopener" aria-label="Arquivo 06: abrir perfil oficial da Aino na Privacy"><span class="magazine-frame" aria-hidden="true"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i></span><img src="assets/capa-6.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Arquivo 06"><span class="magazine-edition">VOL. 08</span><div class="collection-info"><small>Capa do acervo • verificar publicação</small><h3>Arquivo 06</h3><p>Editorial noturno</p><b>Ver na Privacy ↗</b></div></a>
  </div>
 </div></section>
 <div class="band" aria-hidden="true">Elegância <span>✦</span> atitude <span>✦</span> imaginação <span>✦</span> Aino Lehtonen</div>
