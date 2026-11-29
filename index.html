@@ -71,6 +71,17 @@ button,a{-webkit-tap-highlight-color:transparent}
 .magazine-grid .collection-info b{display:block;color:#ffb268}
 @media(max-width:850px){.magazine-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}}
 @media(max-width:420px){.magazine-grid{gap:12px}.magazine-grid .magazine-cover{border-width:3px}.magazine-grid .magazine-cover:before{font-size:clamp(1.8rem,8vw,2.5rem)}.magazine-edition{top:44px;right:8px;font-size:.55rem}.magazine-grid .collection-info h3{font-size:1.24rem}.magazine-grid .collection-info p{font-size:.67rem}.magazine-grid .collection-info b{font-size:.68rem}}
+
+/* Hero primeiro + moldura vermelha: revisão 29/11 */
+.hero{padding:76px 0 92px;background:radial-gradient(ellipse at 88% 25%,rgba(130,8,26,.25),transparent 55%),linear-gradient(135deg,#17070d 0%,#0b060a 58%,#21040e 100%)}
+.hero .hero-visual{isolation:isolate}
+.hero .portrait{border:3px solid #a3192d;outline:1px solid #e04b55;outline-offset:5px;box-shadow:0 0 0 9px rgba(98,10,28,.34),inset 0 0 0 2px rgba(255,119,125,.16),0 32px 88px #000a,0 0 42px rgba(167,19,44,.28);border-radius:240px 240px 24px 24px}
+.hero .portrait:after{background:linear-gradient(180deg,transparent 64%,rgba(47,3,16,.5))}
+.hero .portrait-tag{background:linear-gradient(120deg,rgba(69,5,21,.96),rgba(26,6,14,.95));border:1px solid #cc4052;box-shadow:0 10px 30px #0008,0 0 16px rgba(197,31,60,.22)}
+.hero .portrait-tag small{color:#ffabb0}
+.hero h1 em,.hero h1 em{color:#f099a0}
+.hero .eyebrow{color:#ff8e98}
+@media(max-width:700px){.hero{padding-top:40px}.hero .portrait{outline-offset:3px}.hero .portrait-tag{left:10px;bottom:14px}}
 </style>
 </head>
 <body class="lock">
@@ -85,13 +96,25 @@ button,a{-webkit-tap-highlight-color:transparent}
 </div>
 <div class="notice">✦ <strong>AINO PHOTOS</strong> · modelo virtual criada com IA · conteúdo 18+ ✦</div>
 <header id="top"><div class="wrap nav">
- <a class="logo" href="#colecoes">AINO <small>PHOTOS</small></a>
+ <a class="logo" href="#inicio">AINO <small>PHOTOS</small></a>
  <nav class="menu" aria-label="Navegação principal"><a href="#colecoes">Revistas</a><a href="#sobre">Sobre</a><a href="#encontrar">Onde me encontrar</a></nav>
  <a class="btn btn-primary" href="#encontrar">Ver meus perfis ↓</a>
  <button class="burger" id="burger" aria-label="Abrir menu" aria-controls="mobileMenu" aria-expanded="false" type="button">☰</button>
 </div></header>
 <nav class="mobile-menu" id="mobileMenu" aria-label="Menu móvel" aria-hidden="true"><a href="#colecoes">Coleções</a><a href="#sobre">Sobre</a><a href="#encontrar">Onde me encontrar</a><button id="closeMenu" type="button">Fechar</button></nav>
 <main>
+<section class="hero" id="inicio"><div class="wrap hero-grid">
+ <div><span class="eyebrow">Conheça Aino Lehtonen</span>
+  <h1>Um pouco de <em>mistério.</em><br> Muito de atitude.</h1>
+  <p class="hero-lead">Entre no meu universo: editoriais, cetim, luz suave e diferentes versões da mesma personalidade. Escolha onde acompanhar minhas novidades.</p>
+  <div class="actions">
+   <a class="btn btn-primary" data-out="fanvue" data-section="hero" href="https://www.fanvue.com/aino_lehtonen_6202" target="_blank" rel="noopener">Me ver na Fanvue ↗</a>
+   <a class="btn btn-ghost" data-out="privacy" data-section="hero" href="https://privacy.com.br/profile/Aino_Lehtonen_" target="_blank" rel="noopener">Me ver na Privacy ↗</a>
+  </div>
+  <p class="hero-note">Modelo virtual criada com IA · Conteúdo destinado a maiores de 18 anos</p>
+ </div>
+ <div class="hero-visual"><div class="portrait"><img src="assets/aino-02.webp" alt="Aino Lehtonen em editorial de cetim vinho" fetchpriority="high" decoding="async" width="720" height="960"></div><div class="portrait-tag"><small>Seu próximo universo</small><b>Aino Lehtonen</b></div></div>
+</div></section>
 <section class="section magazine-first" id="colecoes"><div class="wrap">
  <div class="section-head"><div><span class="eyebrow">Um universo em capítulos</span><h2>Minhas <em>revistas</em></h2></div><p>Oito capas do acervo editorial da Aino. Toque em qualquer edição para abrir seu perfil na Privacy. A disponibilidade de cada coleção deve ser confirmada na plataforma.</p></div>
  <div class="collections magazine-grid" aria-label="Capas da Aino Photos">
@@ -105,18 +128,6 @@ button,a{-webkit-tap-highlight-color:transparent}
   <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-arquivo-08" target="_blank" rel="noopener" aria-label="Arquivo 08: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-8.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Arquivo 08"><span class="magazine-edition">VOL. 08</span><div class="collection-info"><small>Capa do acervo • verificar publicação</small><h3>Arquivo 08</h3><p>Renda escura</p><b>Ver na Privacy ↗</b></div></a>
 
  </div>
-</div></section>
-<section class="hero" id="inicio"><div class="wrap hero-grid">
- <div><span class="eyebrow">Conheça Aino Lehtonen</span>
-  <h1>Um pouco de <em>mistério.</em><br> Muito de atitude.</h1>
-  <p class="hero-lead">Entre no meu universo: editoriais, cetim, luz suave e diferentes versões da mesma personalidade. Escolha onde acompanhar minhas novidades.</p>
-  <div class="actions">
-   <a class="btn btn-primary" data-out="fanvue" data-section="hero" href="https://www.fanvue.com/aino_lehtonen_6202" target="_blank" rel="noopener">Me ver na Fanvue ↗</a>
-   <a class="btn btn-ghost" data-out="privacy" data-section="hero" href="https://privacy.com.br/profile/Aino_Lehtonen_" target="_blank" rel="noopener">Me ver na Privacy ↗</a>
-  </div>
-  <p class="hero-note">Modelo virtual criada com IA · Conteúdo destinado a maiores de 18 anos</p>
- </div>
- <div class="hero-visual"><div class="portrait"><img src="assets/aino-02.webp" alt="Aino Lehtonen em editorial de cetim vinho" fetchpriority="high" decoding="async" width="720" height="960"></div><div class="portrait-tag"><small>Seu próximo universo</small><b>Aino Lehtonen</b></div></div>
 </div></section>
 <div class="band" aria-hidden="true">Elegância <span>✦</span> atitude <span>✦</span> imaginação <span>✦</span> Aino Lehtonen</div>
 <section class="section" id="encontrar" style="background:linear-gradient(180deg,#12080f,#0d070c)">
