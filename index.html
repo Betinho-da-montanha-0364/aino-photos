@@ -109,7 +109,7 @@ footer{border-top:1px solid var(--line);padding:55px 0 100px}.footer-grid{displa
 <script>
 'use strict';
 const CONFIG={fanvue:'https://www.fanvue.com/aino_lehtonen_6202',privacy:'https://privacy.com.br/profile/Aino_Lehtonen_',utm:{source:'ainophotos',medium:'site'}};
-function trackedUrl(platform,section){const url=new URL(CONFIG[platform]);url.searchParams.set('utm_source',CONFIG.utm.source);url.searchParams.set('utm_medium',CONFIG.utm.medium);url.searchParams.set('utm_campaign',section||'site');return url.toString()}
+function trackedUrl(platform,section){const url=new URL(CONFIG[platform]);if(platform==='privacy')return url.toString();url.searchParams.set('utm_source',CONFIG.utm.source);url.searchParams.set('utm_medium',CONFIG.utm.medium);url.searchParams.set('utm_campaign',section||'site');return url.toString()}
 document.querySelectorAll('[data-out]').forEach(link=>{const platform=link.dataset.out;if(CONFIG[platform])link.href=trackedUrl(platform,link.dataset.section)});
 const gate=document.getElementById('gate');
 function enterSite(){gate.classList.add('hide');document.body.classList.remove('lock');try{localStorage.setItem('aino18','1')}catch(e){}}
