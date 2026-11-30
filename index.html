@@ -684,6 +684,24 @@ footer{background:#14050b;border-top-color:#9a344d77}
 }
 .magazine-grid .magazine-cover.aino-baked-cover::after,
 .magazine-grid .magazine-cover.aino-baked-cover::before{content:none!important;display:none!important}
+
+/* 2026-11-30 — Capas finais com tipografia incorporada à própria imagem.
+   Algumas artes têm proporções 3:4 ou 9:16, enquanto o cartão da estante é 2:3.
+   object-fit:cover cortava masthead e legendas (especialmente OBSIDIAN).
+   Exibir a arte INTEIRA, sem recorte ou distorção, com fundo discreto.
+   Não afeta Blush/Nocturne que usam tipografia HTML separada. */
+.magazine-grid .magazine-cover.aino-baked-cover{
+  background:#1b1118!important;
+}
+.magazine-grid .magazine-cover.aino-baked-cover>img{
+  object-fit:contain!important;
+  object-position:center center!important;
+  transform:none!important;
+}
+.magazine-grid .magazine-cover.aino-baked-cover:hover>img,
+.magazine-grid .magazine-cover.aino-baked-cover:focus-visible>img{
+  transform:none!important;
+}
 </style>
 </head>
 <body class="lock">
