@@ -491,6 +491,110 @@ footer{background:#14050b;border-top-color:#9a344d77}
   .magazine-grid .magazine-cover .aino-brand-sub{font-size:clamp(.52rem,2.1vw,.68rem)!important}
   .magazine-grid .magazine-cover .aino-cover-topline{top:15.2%!important}
 }
+
+/* 30/11 — REVISÃO REAL DAS OITO CAPAS: foto até o topo e cópia editorial em fluxo.
+   Retira a faixa bordô; chamadas e título deixam de ocupar coordenadas concorrentes.
+   Fotografia, identidade, legendas, coleções e links permanecem intactos. */
+.magazine-grid .magazine-cover{
+ background:#180c12!important;
+}
+.magazine-grid .magazine-cover>img{
+ top:0!important;bottom:0!important;left:0!important;right:0!important;
+ width:100%!important;height:100%!important;
+ object-fit:cover!important;object-position:50% 18%!important;
+ -webkit-mask-image:none!important;mask-image:none!important;
+}
+.magazine-grid .magazine-cover::after{
+ content:""!important;display:block!important;
+ position:absolute!important;inset:0!important;
+ background:linear-gradient(180deg,rgba(12,5,10,.64) 0%,rgba(12,5,10,.16) 19%,transparent 34%,rgba(14,5,10,.08) 43%,rgba(13,5,10,.82) 59%,rgba(13,5,10,.97) 100%)!important;
+ pointer-events:none!important;z-index:2!important;
+}
+.magazine-grid .magazine-cover .aino-masthead{
+ top:2.5%!important;
+}
+.magazine-grid .magazine-cover .aino-cover-topline{
+ top:13.5%!important;left:8%!important;right:8%!important;
+ font-size:clamp(.5rem,.65vw,.65rem)!important;
+ letter-spacing:.18em!important;line-height:1.3!important;
+}
+.magazine-grid .magazine-cover .aino-cover-copy{
+ position:absolute!important;z-index:14!important;
+ left:7%!important;right:7%!important;bottom:5%!important;
+ display:flex!important;flex-direction:column!important;
+ align-items:stretch!important;justify-content:flex-end!important;gap:6px!important;
+ max-height:52%!important;min-width:0!important;
+ pointer-events:none!important;text-shadow:0 1px 5px #000,0 2px 8px #000!important;
+}
+.magazine-grid .magazine-cover .aino-cover-copy .aino-cover-calls{
+ position:static!important;inset:auto!important;
+ left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;
+ width:100%!important;max-width:100%!important;min-width:0!important;
+ display:flex!important;flex-direction:column!important;
+ gap:3px!important;margin:0 0 4px!important;
+ font:600 clamp(.52rem,.68vw,.66rem)/1.2 var(--sans)!important;
+ text-align:left!important;align-items:flex-start!important;
+ letter-spacing:.01em!important;
+}
+.magazine-grid .magazine-cover .aino-cover-copy .aino-calls-right{
+ text-align:right!important;align-items:flex-end!important;
+}
+.magazine-grid .magazine-cover .aino-cover-copy .aino-call{
+ display:block!important;max-width:100%!important;
+ text-wrap:balance!important;overflow-wrap:break-word!important;
+}
+.magazine-grid .magazine-cover .aino-cover-copy .aino-call-third{display:none!important}
+.magazine-grid .magazine-cover .aino-cover-copy .aino-editorial-info{
+ position:static!important;inset:auto!important;
+ left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;
+ display:flex!important;flex-direction:column!important;
+ align-items:stretch!important;gap:3px!important;
+ padding:0 24% 0 0!important;margin:0!important;
+ max-width:100%!important;min-width:0!important;
+}
+.magazine-grid .magazine-cover .aino-cover-copy .aino-cover-quote{
+ display:block!important;max-width:100%!important;margin:0 0 2px!important;
+ font:italic 500 clamp(.62rem,.76vw,.75rem)/1.2 var(--serif)!important;
+ overflow-wrap:break-word!important;
+}
+.magazine-grid .magazine-cover .aino-cover-copy .aino-editorial-info h3{
+ display:block!important;
+ font:italic 500 clamp(1.6rem,2.5vw,2.45rem)/.97 var(--serif)!important;
+ margin:0!important;padding:0!important;
+ overflow-wrap:break-word!important;
+}
+.magazine-grid .magazine-cover .aino-cover-copy .aino-editorial-info p{
+ font:italic 500 clamp(.68rem,.87vw,.85rem)/1.18 var(--serif)!important;
+ margin:0!important;overflow-wrap:break-word!important;
+}
+.magazine-grid .magazine-cover .aino-editorial-seal{
+ bottom:5%!important;right:4%!important;left:auto!important;
+ width:19%!important;z-index:15!important;
+}
+@media(max-width:600px){
+ .magazine-grid .magazine-cover .aino-cover-copy{
+   left:7%!important;right:7%!important;bottom:5%!important;max-height:53%!important;
+   gap:7px!important;
+ }
+ .magazine-grid .magazine-cover .aino-cover-copy .aino-cover-calls{
+   font-size:clamp(.59rem,2.5vw,.76rem)!important;gap:4px!important;
+ }
+ .magazine-grid .magazine-cover .aino-cover-copy .aino-cover-quote{
+   font-size:clamp(.7rem,2.65vw,.88rem)!important;
+ }
+ .magazine-grid .magazine-cover .aino-cover-copy .aino-editorial-info h3{
+   font-size:clamp(1.65rem,7.8vw,2.5rem)!important;
+ }
+ .magazine-grid .magazine-cover .aino-cover-copy .aino-editorial-info p{
+   font-size:clamp(.72rem,2.7vw,.95rem)!important;
+ }
+ .magazine-grid .magazine-cover .aino-cover-topline{top:13.8%!important}
+}
+@media(max-width:390px){
+ .magazine-grid .magazine-cover .aino-cover-copy{gap:4px!important;max-height:55%!important}
+ .magazine-grid .magazine-cover .aino-cover-copy .aino-cover-calls{font-size:.59rem!important;gap:2px!important}
+ .magazine-grid .magazine-cover .aino-cover-copy .aino-editorial-info h3{font-size:clamp(1.5rem,7.1vw,1.95rem)!important}
+}
 </style>
 </head>
 <body class="lock">
@@ -555,7 +659,9 @@ footer{background:#14050b;border-top-color:#9a344d77}
 </g><g fill="none" stroke="#737985" stroke-width="2" opacity=".9">
 <path d="M8 220V24Q8 8 24 8H220M992 220V24Q992 8 976 8H780M8 1180V1376Q8 1392 24 1392H220M992 1180V1376Q992 1392 976 1392H780"/>
 <path d="M34 180Q95 190 112 142Q125 107 164 110Q202 112 210 72M966 180Q905 190 888 142Q875 107 836 110Q798 112 790 72M34 1220Q95 1210 112 1258Q125 1293 164 1290Q202 1288 210 1328M966 1220Q905 1210 888 1258Q875 1293 836 1290Q798 1288 790 1328"/>
-</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">ENSAIO DE ESTREIA</span><span class="aino-cover-calls aino-calls-left"><span class="aino-call"><strong>Finlandesa</strong> de nascimento, brasileira de coração</span><span class="aino-call"><strong>20 fotos</strong> inéditas em cetim rosa</span><span class="aino-call aino-call-third"><strong>Entrevista:</strong> o que a deixa sem graça</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Eu fico vermelha fácil… mas você vai gostar.”</span><h3>Blush</h3><p>A primeira vez de Aino diante das câmeras</p></div><span class="aino-privacy-seal aino-editorial-seal"><span>Ensaio completo na Privacy</span></span></a>
+</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">ENSAIO DE ESTREIA</span><div class="aino-cover-copy">
+<span class="aino-cover-calls aino-calls-left"><span class="aino-call"><strong>Finlandesa</strong> de nascimento, brasileira de coração</span><span class="aino-call"><strong>20 fotos</strong> inéditas em cetim rosa</span><span class="aino-call aino-call-third"><strong>Entrevista:</strong> o que a deixa sem graça</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Eu fico vermelha fácil… mas você vai gostar.”</span><h3>Blush</h3><p>A primeira vez de Aino diante das câmeras</p></div>
+</div><span class="aino-privacy-seal aino-editorial-seal"><span>Ensaio completo na Privacy</span></span></a>
   <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-midnight-blue" target="_blank" rel="noopener" aria-label="Midnight Blue: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-4.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Midnight Blue"><span class="aino-cover-frame" aria-hidden="true"><svg class="aino-ornaments" viewBox="0 0 1000 1400" preserveAspectRatio="none" aria-hidden="true">
 <g fill="none" stroke="#d9dce2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".96">
 <path d="M18 190V34Q18 18 36 18H190M18 110Q62 110 62 66Q62 34 96 34Q132 34 132 72Q132 98 158 98Q181 98 181 75"/>
@@ -573,7 +679,9 @@ footer{background:#14050b;border-top-color:#9a344d77}
 </g><g fill="none" stroke="#737985" stroke-width="2" opacity=".9">
 <path d="M8 220V24Q8 8 24 8H220M992 220V24Q992 8 976 8H780M8 1180V1376Q8 1392 24 1392H220M992 1180V1376Q992 1392 976 1392H780"/>
 <path d="M34 180Q95 190 112 142Q125 107 164 110Q202 112 210 72M966 180Q905 190 888 142Q875 107 836 110Q798 112 790 72M34 1220Q95 1210 112 1258Q125 1293 164 1290Q202 1288 210 1328M966 1220Q905 1210 888 1258Q875 1293 836 1290Q798 1288 790 1328"/>
-</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">EDIÇÃO MADRUGADA</span><span class="aino-cover-calls aino-calls-right"><span class="aino-call"><strong>Pijama de seda</strong> e nenhuma pressa</span><span class="aino-call"><strong>Os segredos</strong> das 3 da manhã</span><span class="aino-call aino-call-third"><strong>Bastidores:</strong> risadas fora do roteiro</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Quem disse que eu estava com sono?”</span><h3>Midnight Blue</h3><p>Insônia nunca foi tão bonita</p></div><span class="aino-privacy-seal aino-editorial-seal"><span>Só na Privacy</span></span></a>
+</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">EDIÇÃO MADRUGADA</span><div class="aino-cover-copy">
+<span class="aino-cover-calls aino-calls-right"><span class="aino-call"><strong>Pijama de seda</strong> e nenhuma pressa</span><span class="aino-call"><strong>Os segredos</strong> das 3 da manhã</span><span class="aino-call aino-call-third"><strong>Bastidores:</strong> risadas fora do roteiro</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Quem disse que eu estava com sono?”</span><h3>Midnight Blue</h3><p>Insônia nunca foi tão bonita</p></div>
+</div><span class="aino-privacy-seal aino-editorial-seal"><span>Só na Privacy</span></span></a>
 <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-renda-noir" target="_blank" rel="noopener" aria-label="Renda Noir: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-2.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Renda Noir"><span class="aino-cover-frame" aria-hidden="true"><svg class="aino-ornaments" viewBox="0 0 1000 1400" preserveAspectRatio="none" aria-hidden="true">
 <g fill="none" stroke="#d9dce2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".96">
 <path d="M18 190V34Q18 18 36 18H190M18 110Q62 110 62 66Q62 34 96 34Q132 34 132 72Q132 98 158 98Q181 98 181 75"/>
@@ -591,7 +699,9 @@ footer{background:#14050b;border-top-color:#9a344d77}
 </g><g fill="none" stroke="#737985" stroke-width="2" opacity=".9">
 <path d="M8 220V24Q8 8 24 8H220M992 220V24Q992 8 976 8H780M8 1180V1376Q8 1392 24 1392H220M992 1180V1376Q992 1392 976 1392H780"/>
 <path d="M34 180Q95 190 112 142Q125 107 164 110Q202 112 210 72M966 180Q905 190 888 142Q875 107 836 110Q798 112 790 72M34 1220Q95 1210 112 1258Q125 1293 164 1290Q202 1288 210 1328M966 1220Q905 1210 888 1258Q875 1293 836 1290Q798 1288 790 1328"/>
-</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">EDIÇÃO NOIR</span><span class="aino-cover-calls aino-calls-right"><span class="aino-call"><strong>Renda preta</strong> e olhar de quem sabe</span><span class="aino-call"><strong>Depois da meia-noite:</strong> o que acontece</span><span class="aino-call aino-call-third"><strong>Ensaio inédito</strong> em 20 fotos</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Eu sou tímida. Até apagarem a luz.”</span><h3>Renda Noir</h3><p>O lado escuro de Aino</p></div><span class="aino-privacy-seal aino-editorial-seal"><span>Continua na Privacy</span></span></a>
+</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">EDIÇÃO NOIR</span><div class="aino-cover-copy">
+<span class="aino-cover-calls aino-calls-right"><span class="aino-call"><strong>Renda preta</strong> e olhar de quem sabe</span><span class="aino-call"><strong>Depois da meia-noite:</strong> o que acontece</span><span class="aino-call aino-call-third"><strong>Ensaio inédito</strong> em 20 fotos</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Eu sou tímida. Até apagarem a luz.”</span><h3>Renda Noir</h3><p>O lado escuro de Aino</p></div>
+</div><span class="aino-privacy-seal aino-editorial-seal"><span>Continua na Privacy</span></span></a>
   <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-rouge" target="_blank" rel="noopener" aria-label="Rouge: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-7.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Rouge"><span class="aino-cover-frame" aria-hidden="true"><svg class="aino-ornaments" viewBox="0 0 1000 1400" preserveAspectRatio="none" aria-hidden="true">
 <g fill="none" stroke="#d9dce2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".96">
 <path d="M18 190V34Q18 18 36 18H190M18 110Q62 110 62 66Q62 34 96 34Q132 34 132 72Q132 98 158 98Q181 98 181 75"/>
@@ -609,7 +719,9 @@ footer{background:#14050b;border-top-color:#9a344d77}
 </g><g fill="none" stroke="#737985" stroke-width="2" opacity=".9">
 <path d="M8 220V24Q8 8 24 8H220M992 220V24Q992 8 976 8H780M8 1180V1376Q8 1392 24 1392H220M992 1180V1376Q992 1392 976 1392H780"/>
 <path d="M34 180Q95 190 112 142Q125 107 164 110Q202 112 210 72M966 180Q905 190 888 142Q875 107 836 110Q798 112 790 72M34 1220Q95 1210 112 1258Q125 1293 164 1290Q202 1288 210 1328M966 1220Q905 1210 888 1258Q875 1293 836 1290Q798 1288 790 1328"/>
-</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">ESPECIAL PAIXÃO</span><span class="aino-cover-calls aino-calls-right"><span class="aino-call"><strong>Robe aberto,</strong> conversa franca</span><span class="aino-call"><strong>Cinco coisas</strong> que a deixam corada</span><span class="aino-call aino-call-third"><strong>Ensaio exclusivo</strong> à luz de velas</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Vermelho é a cor de quem não tem medo.”</span><h3>Rouge</h3><p>O vermelho que ela não tira</p></div><span class="aino-privacy-seal aino-editorial-seal"><span>Desamarre na Privacy</span></span></a>
+</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">ESPECIAL PAIXÃO</span><div class="aino-cover-copy">
+<span class="aino-cover-calls aino-calls-right"><span class="aino-call"><strong>Robe aberto,</strong> conversa franca</span><span class="aino-call"><strong>Cinco coisas</strong> que a deixam corada</span><span class="aino-call aino-call-third"><strong>Ensaio exclusivo</strong> à luz de velas</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Vermelho é a cor de quem não tem medo.”</span><h3>Rouge</h3><p>O vermelho que ela não tira</p></div>
+</div><span class="aino-privacy-seal aino-editorial-seal"><span>Desamarre na Privacy</span></span></a>
   <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-pérola" target="_blank" rel="noopener" aria-label="Pérola: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-5.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Pérola"><span class="aino-cover-frame" aria-hidden="true"><svg class="aino-ornaments" viewBox="0 0 1000 1400" preserveAspectRatio="none" aria-hidden="true">
 <g fill="none" stroke="#d9dce2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".96">
 <path d="M18 190V34Q18 18 36 18H190M18 110Q62 110 62 66Q62 34 96 34Q132 34 132 72Q132 98 158 98Q181 98 181 75"/>
@@ -627,7 +739,9 @@ footer{background:#14050b;border-top-color:#9a344d77}
 </g><g fill="none" stroke="#737985" stroke-width="2" opacity=".9">
 <path d="M8 220V24Q8 8 24 8H220M992 220V24Q992 8 976 8H780M8 1180V1376Q8 1392 24 1392H220M992 1180V1376Q992 1392 976 1392H780"/>
 <path d="M34 180Q95 190 112 142Q125 107 164 110Q202 112 210 72M966 180Q905 190 888 142Q875 107 836 110Q798 112 790 72M34 1220Q95 1210 112 1258Q125 1293 164 1290Q202 1288 210 1328M966 1220Q905 1210 888 1258Q875 1293 836 1290Q798 1288 790 1328"/>
-</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">EDIÇÃO LUZ</span><span class="aino-cover-calls aino-calls-left"><span class="aino-call"><strong>Cetim claro</strong> e pensamentos nada inocentes</span><span class="aino-call"><strong>Beleza nórdica</strong> sem filtro</span><span class="aino-call aino-call-third"><strong>Making of:</strong> um dia no estúdio</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Toda pérola esconde um mistério.”</span><h3>Pérola</h3><p>Delicada só na aparência</p></div><span class="aino-privacy-seal aino-editorial-seal"><span>Descubra na Privacy</span></span></a>
+</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">EDIÇÃO LUZ</span><div class="aino-cover-copy">
+<span class="aino-cover-calls aino-calls-left"><span class="aino-call"><strong>Cetim claro</strong> e pensamentos nada inocentes</span><span class="aino-call"><strong>Beleza nórdica</strong> sem filtro</span><span class="aino-call aino-call-third"><strong>Making of:</strong> um dia no estúdio</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Toda pérola esconde um mistério.”</span><h3>Pérola</h3><p>Delicada só na aparência</p></div>
+</div><span class="aino-privacy-seal aino-editorial-seal"><span>Descubra na Privacy</span></span></a>
   <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-silk-morning" target="_blank" rel="noopener" aria-label="Silk Morning: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-1.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Silk Morning"><span class="aino-cover-frame" aria-hidden="true"><svg class="aino-ornaments" viewBox="0 0 1000 1400" preserveAspectRatio="none" aria-hidden="true">
 <g fill="none" stroke="#d9dce2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".96">
 <path d="M18 190V34Q18 18 36 18H190M18 110Q62 110 62 66Q62 34 96 34Q132 34 132 72Q132 98 158 98Q181 98 181 75"/>
@@ -645,7 +759,9 @@ footer{background:#14050b;border-top-color:#9a344d77}
 </g><g fill="none" stroke="#737985" stroke-width="2" opacity=".9">
 <path d="M8 220V24Q8 8 24 8H220M992 220V24Q992 8 976 8H780M8 1180V1376Q8 1392 24 1392H220M992 1180V1376Q992 1392 976 1392H780"/>
 <path d="M34 180Q95 190 112 142Q125 107 164 110Q202 112 210 72M966 180Q905 190 888 142Q875 107 836 110Q798 112 790 72M34 1220Q95 1210 112 1258Q125 1293 164 1290Q202 1288 210 1328M966 1220Q905 1210 888 1258Q875 1293 836 1290Q798 1288 790 1328"/>
-</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">EDIÇÃO DE COLECIONADOR</span><span class="aino-cover-calls aino-calls-left"><span class="aino-call"><strong>Cetim vinho</strong> ao primeiro raio de sol</span><span class="aino-call"><strong>Manhãs preguiçosas:</strong> o guia da Aino</span><span class="aino-call aino-call-third"><strong>+20 fotos</strong> em alta resolução</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Bom dia é melhor quando começa devagar.”</span><h3>Silk Morning</h3><p>Café na cama, sem pressa de levantar</p></div><span class="aino-privacy-seal aino-editorial-seal"><span>Acorde comigo na Privacy</span></span></a>
+</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">EDIÇÃO DE COLECIONADOR</span><div class="aino-cover-copy">
+<span class="aino-cover-calls aino-calls-left"><span class="aino-call"><strong>Cetim vinho</strong> ao primeiro raio de sol</span><span class="aino-call"><strong>Manhãs preguiçosas:</strong> o guia da Aino</span><span class="aino-call aino-call-third"><strong>+20 fotos</strong> em alta resolução</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Bom dia é melhor quando começa devagar.”</span><h3>Silk Morning</h3><p>Café na cama, sem pressa de levantar</p></div>
+</div><span class="aino-privacy-seal aino-editorial-seal"><span>Acorde comigo na Privacy</span></span></a>
   <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-obsidiana" target="_blank" rel="noopener" aria-label="Obsidiana: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-8.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Obsidiana"><span class="aino-cover-frame" aria-hidden="true"><svg class="aino-ornaments" viewBox="0 0 1000 1400" preserveAspectRatio="none" aria-hidden="true">
 <g fill="none" stroke="#d9dce2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".96">
 <path d="M18 190V34Q18 18 36 18H190M18 110Q62 110 62 66Q62 34 96 34Q132 34 132 72Q132 98 158 98Q181 98 181 75"/>
@@ -663,7 +779,9 @@ footer{background:#14050b;border-top-color:#9a344d77}
 </g><g fill="none" stroke="#737985" stroke-width="2" opacity=".9">
 <path d="M8 220V24Q8 8 24 8H220M992 220V24Q992 8 976 8H780M8 1180V1376Q8 1392 24 1392H220M992 1180V1376Q992 1392 976 1392H780"/>
 <path d="M34 180Q95 190 112 142Q125 107 164 110Q202 112 210 72M966 180Q905 190 888 142Q875 107 836 110Q798 112 790 72M34 1220Q95 1210 112 1258Q125 1293 164 1290Q202 1288 210 1328M966 1220Q905 1210 888 1258Q875 1293 836 1290Q798 1288 790 1328"/>
-</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">EDIÇÃO RARA</span><span class="aino-cover-calls aino-calls-left"><span class="aino-call"><strong>Pedra vulcânica,</strong> pele de seda</span><span class="aino-call"><strong>Aino responde:</strong> ciúmes, viagens e manias</span><span class="aino-call aino-call-third"><strong>Tiragem limitada</strong> para assinantes</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Fria por fora? Nem um pouco.”</span><h3>Obsidiana</h3><p>Brilho escuro, temperatura alta</p></div><span class="aino-privacy-seal aino-editorial-seal"><span>Exclusivo para assinantes</span></span></a>
+</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">EDIÇÃO RARA</span><div class="aino-cover-copy">
+<span class="aino-cover-calls aino-calls-left"><span class="aino-call"><strong>Pedra vulcânica,</strong> pele de seda</span><span class="aino-call"><strong>Aino responde:</strong> ciúmes, viagens e manias</span><span class="aino-call aino-call-third"><strong>Tiragem limitada</strong> para assinantes</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Fria por fora? Nem um pouco.”</span><h3>Obsidiana</h3><p>Brilho escuro, temperatura alta</p></div>
+</div><span class="aino-privacy-seal aino-editorial-seal"><span>Exclusivo para assinantes</span></span></a>
   <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-nocturne" target="_blank" rel="noopener" aria-label="Nocturne: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-6.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Nocturne"><span class="aino-cover-frame" aria-hidden="true"><svg class="aino-ornaments" viewBox="0 0 1000 1400" preserveAspectRatio="none" aria-hidden="true">
 <g fill="none" stroke="#d9dce2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".96">
 <path d="M18 190V34Q18 18 36 18H190M18 110Q62 110 62 66Q62 34 96 34Q132 34 132 72Q132 98 158 98Q181 98 181 75"/>
@@ -681,7 +799,9 @@ footer{background:#14050b;border-top-color:#9a344d77}
 </g><g fill="none" stroke="#737985" stroke-width="2" opacity=".9">
 <path d="M8 220V24Q8 8 24 8H220M992 220V24Q992 8 976 8H780M8 1180V1376Q8 1392 24 1392H220M992 1180V1376Q992 1392 976 1392H780"/>
 <path d="M34 180Q95 190 112 142Q125 107 164 110Q202 112 210 72M966 180Q905 190 888 142Q875 107 836 110Q798 112 790 72M34 1220Q95 1210 112 1258Q125 1293 164 1290Q202 1288 210 1328M966 1220Q905 1210 888 1258Q875 1293 836 1290Q798 1288 790 1328"/>
-</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">EDIÇÃO DE FIM DE ANO</span><span class="aino-cover-calls aino-calls-right"><span class="aino-call"><strong>Do jantar</strong> ao último drink</span><span class="aino-call"><strong>Playlist secreta</strong> para a madrugada</span><span class="aino-call aino-call-third"><strong>Pôster central</strong> do ano</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“A noite é curta para quem chega tarde.”</span><h3>Nocturne</h3><p>Uma noite inteira com Aino</p></div><span class="aino-privacy-seal aino-editorial-seal"><span>A noite continua na Privacy</span></span></a>
+</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">EDIÇÃO DE FIM DE ANO</span><div class="aino-cover-copy">
+<span class="aino-cover-calls aino-calls-right"><span class="aino-call"><strong>Do jantar</strong> ao último drink</span><span class="aino-call"><strong>Playlist secreta</strong> para a madrugada</span><span class="aino-call aino-call-third"><strong>Pôster central</strong> do ano</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“A noite é curta para quem chega tarde.”</span><h3>Nocturne</h3><p>Uma noite inteira com Aino</p></div>
+</div><span class="aino-privacy-seal aino-editorial-seal"><span>A noite continua na Privacy</span></span></a>
  </div>
 </div></section>
 <div class="band" aria-hidden="true">Elegância <span>✦</span> atitude <span>✦</span> imaginação <span>✦</span> Aino Lehtonen</div>
