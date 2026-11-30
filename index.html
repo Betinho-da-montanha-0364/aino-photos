@@ -427,6 +427,17 @@ footer{background:#14050b;border-top-color:#9a344d77}
 .magazine-grid .magazine-cover .aino-editorial-info p{font-style:italic;font-size:clamp(.72rem,1vw,.9rem)!important;line-height:1.25!important;text-shadow:0 1px 6px #000,0 0 2px #000;color:#fff!important}
 .magazine-grid .magazine-cover .aino-editorial-seal{bottom:12%!important}
 @media(max-width:560px){.magazine-grid .magazine-cover .aino-editorial-info{bottom:11.5%!important;right:30%!important}.magazine-grid .magazine-cover .aino-editorial-info h3{font-size:clamp(1.5rem,7vw,2rem)!important}}
+
+/* Capas padrão Playboy: faixa do título no topo, foto abaixo, nenhum texto no rosto (Claude 30/11) */
+.magazine-grid .magazine-cover{background:linear-gradient(180deg,#2a0711 0%,#3b0b19 22%,#1a050b 100%)!important}
+.magazine-grid .magazine-cover>img{top:21%!important;bottom:auto!important;left:0!important;right:auto!important;width:100%!important;height:79%!important;object-fit:cover!important;object-position:50% 6%!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 8%);mask-image:linear-gradient(180deg,transparent 0,#000 8%)}
+.magazine-grid .aino-masthead{top:3.5%!important}
+.magazine-grid .magazine-cover .aino-cover-topline{top:15.2%!important;color:#f3d9a4!important;letter-spacing:.28em!important}
+.magazine-grid .magazine-cover .aino-cover-calls{top:51.5%!important;bottom:auto!important;width:44%!important;gap:5px!important}
+.magazine-grid .magazine-cover .aino-call-third{display:none!important}
+.magazine-grid .magazine-cover .aino-cover-calls .aino-call{text-shadow:0 1px 6px #000,0 0 2px #000}
+.magazine-grid .magazine-cover .aino-editorial-info{bottom:12%!important}
+@media(max-width:560px){.magazine-grid .aino-masthead{top:3%!important}.magazine-grid .magazine-cover .aino-cover-topline{top:14.8%!important}.magazine-grid .magazine-cover .aino-cover-calls{width:50%!important}}
 </style>
 </head>
 <body class="lock">
