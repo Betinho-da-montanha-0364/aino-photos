@@ -595,6 +595,19 @@ footer{background:#14050b;border-top-color:#9a344d77}
  .magazine-grid .magazine-cover .aino-cover-copy .aino-cover-calls{font-size:.59rem!important;gap:2px!important}
  .magazine-grid .magazine-cover .aino-cover-copy .aino-editorial-info h3{font-size:clamp(1.5rem,7.1vw,1.95rem)!important}
 }
+
+/* Piloto da capa Blush: fotografia limpa, sem selo, chamadas, molduras ou tarjas. */
+.magazine-grid .magazine-cover.aino-premium-cover{position:relative!important;isolation:isolate!important;overflow:hidden!important;background:#110b10!important;border:0!important;border-radius:0!important;outline:0!important;box-shadow:none!important;aspect-ratio:3/4.45!important}
+.magazine-grid .magazine-cover.aino-premium-cover>img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 17%!important;mask-image:none!important;-webkit-mask-image:none!important;box-shadow:none!important;filter:none!important;z-index:0!important}
+.magazine-grid .magazine-cover.aino-premium-cover::before{display:none!important;content:none!important}
+.magazine-grid .magazine-cover.aino-premium-cover::after{display:block!important;content:""!important;position:absolute!important;inset:0!important;z-index:1!important;pointer-events:none!important;background:linear-gradient(180deg,rgba(12,7,11,.43),transparent 26%,transparent 52%,rgba(12,7,11,.12) 66%,rgba(12,7,11,.84) 100%)!important}
+.magazine-grid .aino-premium-cover .lux-masthead{position:absolute!important;z-index:3!important;top:4%!important;left:0!important;right:0!important;display:flex!important;align-items:center!important;flex-direction:column!important;gap:3px!important;text-align:center!important;pointer-events:none!important;font:500 clamp(1.45rem,2.3vw,2.25rem)/1 Georgia,serif!important;letter-spacing:.12em!important;color:#f7e7c8!important;text-shadow:0 2px 8px #130710!important}
+.magazine-grid .aino-premium-cover .lux-masthead small{font:700 clamp(.48rem,.76vw,.7rem)/1.1 var(--sans)!important;letter-spacing:.4em!important;color:#fff3df!important}
+.magazine-grid .aino-premium-cover .lux-edition{position:absolute!important;z-index:3!important;top:15%!important;left:6%!important;right:6%!important;text-align:center!important;font:700 clamp(.44rem,.56vw,.6rem)/1.2 var(--sans)!important;letter-spacing:.17em!important;color:#fff3df!important;text-shadow:0 1px 5px #100810!important;pointer-events:none!important}
+.magazine-grid .aino-premium-cover .lux-headline{position:absolute!important;z-index:3!important;left:7%!important;right:7%!important;bottom:6%!important;display:flex!important;flex-direction:column!important;gap:6px!important;align-items:flex-start!important;pointer-events:none!important;color:#fff8ed!important;text-shadow:0 2px 8px #080409!important}
+.magazine-grid .aino-premium-cover .lux-headline strong{font:500 clamp(2.1rem,3.6vw,3.5rem)/.94 var(--serif)!important;letter-spacing:.01em!important;color:inherit!important}
+.magazine-grid .aino-premium-cover .lux-headline em{font:italic 500 clamp(.74rem,1vw,.96rem)/1.25 var(--serif)!important;color:inherit!important;max-width:92%!important}
+@media(max-width:600px){.magazine-grid .aino-premium-cover .lux-masthead{font-size:clamp(1.75rem,6vw,2.4rem)!important}.magazine-grid .aino-premium-cover .lux-edition{font-size:clamp(.53rem,1.8vw,.66rem)!important}.magazine-grid .aino-premium-cover .lux-headline strong{font-size:clamp(2.2rem,10vw,3.4rem)!important}.magazine-grid .aino-premium-cover .lux-headline em{font-size:clamp(.86rem,3.2vw,1.06rem)!important}}
 </style>
 </head>
 <body class="lock">
@@ -642,26 +655,7 @@ footer{background:#14050b;border-top-color:#9a344d77}
 <section class="section magazine-first" id="colecoes"><div class="wrap">
  <div class="section-head"><div><span class="eyebrow">Um universo em capítulos</span><h2>Minhas <em>revistas</em></h2></div><p>Explore os editoriais da Aino e descubra mais no perfil oficial da Privacy.</p></div>
  <div class="collections magazine-grid" aria-label="Capas da Aino Photos">
-  <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-blush" target="_blank" rel="noopener" aria-label="Blush: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-3.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Blush"><span class="aino-cover-frame" aria-hidden="true"><svg class="aino-ornaments" viewBox="0 0 1000 1400" preserveAspectRatio="none" aria-hidden="true">
-<g fill="none" stroke="#d9dce2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".96">
-<path d="M18 190V34Q18 18 36 18H190M18 110Q62 110 62 66Q62 34 96 34Q132 34 132 72Q132 98 158 98Q181 98 181 75"/>
-<path d="M28 154Q76 154 76 108Q76 82 98 82Q116 82 116 103Q116 120 135 120Q154 120 154 101"/>
-<path d="M34 34Q65 52 52 83Q42 107 67 119M96 18Q109 48 140 48Q166 48 181 30"/>
-<path d="M982 190V34Q982 18 964 18H810M982 110Q938 110 938 66Q938 34 904 34Q868 34 868 72Q868 98 842 98Q819 98 819 75"/>
-<path d="M972 154Q924 154 924 108Q924 82 902 82Q884 82 884 103Q884 120 865 120Q846 120 846 101"/>
-<path d="M966 34Q935 52 948 83Q958 107 933 119M904 18Q891 48 860 48Q834 48 819 30"/>
-<path d="M18 1210V1366Q18 1382 36 1382H190M18 1290Q62 1290 62 1334Q62 1366 96 1366Q132 1366 132 1328Q132 1302 158 1302Q181 1302 181 1325"/>
-<path d="M28 1246Q76 1246 76 1292Q76 1318 98 1318Q116 1318 116 1297Q116 1280 135 1280Q154 1280 154 1299"/>
-<path d="M34 1366Q65 1348 52 1317Q42 1293 67 1281M96 1382Q109 1352 140 1352Q166 1352 181 1370"/>
-<path d="M982 1210V1366Q982 1382 964 1382H810M982 1290Q938 1290 938 1334Q938 1366 904 1366Q868 1366 868 1328Q868 1302 842 1302Q819 1302 819 1325"/>
-<path d="M972 1246Q924 1246 924 1292Q924 1318 902 1318Q884 1318 884 1297Q884 1280 865 1280Q846 1280 846 1299"/>
-<path d="M966 1366Q935 1348 948 1317Q958 1293 933 1281M904 1382Q891 1352 860 1352Q834 1352 819 1370"/>
-</g><g fill="none" stroke="#737985" stroke-width="2" opacity=".9">
-<path d="M8 220V24Q8 8 24 8H220M992 220V24Q992 8 976 8H780M8 1180V1376Q8 1392 24 1392H220M992 1180V1376Q992 1392 976 1392H780"/>
-<path d="M34 180Q95 190 112 142Q125 107 164 110Q202 112 210 72M966 180Q905 190 888 142Q875 107 836 110Q798 112 790 72M34 1220Q95 1210 112 1258Q125 1293 164 1290Q202 1288 210 1328M966 1220Q905 1210 888 1258Q875 1293 836 1290Q798 1288 790 1328"/>
-</g><g fill="#d8d9df" opacity=".95"><circle cx="31" cy="31" r="7"/><circle cx="969" cy="31" r="7"/><circle cx="31" cy="1369" r="7"/><circle cx="969" cy="1369" r="7"/></g></svg><svg class="aino-crown" viewBox="0 0 100 70" aria-hidden="true"><path d="M10 51L4 18l23 17L49 5l22 30 25-17-8 33z" fill="#aeb1b9" stroke="#f2f2f4" stroke-width="3" stroke-linejoin="round"/><path d="M13 54h75v9H13z" fill="#7d818b" stroke="#e8e9ed" stroke-width="2"/><circle cx="4" cy="15" r="4" fill="#f1f1f3"/><circle cx="49" cy="5" r="5" fill="#f1f1f3"/><circle cx="96" cy="15" r="4" fill="#f1f1f3"/></svg><span class="aino-masthead"><span class="aino-brand">AINO</span><span class="aino-brand-sub">PHOTOS</span></span></span><span class="aino-cover-topline">ENSAIO DE ESTREIA</span><div class="aino-cover-copy">
-<span class="aino-cover-calls aino-calls-left"><span class="aino-call"><strong>Finlandesa</strong> de nascimento, brasileira de coração</span><span class="aino-call"><strong>20 fotos</strong> inéditas em cetim rosa</span><span class="aino-call aino-call-third"><strong>Entrevista:</strong> o que a deixa sem graça</span></span><div class="collection-info aino-editorial-info"><span class="aino-cover-quote">“Eu fico vermelha fácil… mas você vai gostar.”</span><h3>Blush</h3><p>A primeira vez de Aino diante das câmeras</p></div>
-</div><span class="aino-privacy-seal aino-editorial-seal"><span>Ensaio completo na Privacy</span></span></a>
+  <a class="collection magazine-cover aino-premium-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-blush" target="_blank" rel="noopener" aria-label="Blush: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-3.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Blush"><span class="lux-masthead">AINO<small>PHOTOS</small></span><span class="lux-edition">ENSAIO DE ESTREIA</span><span class="lux-headline"><strong>BLUSH</strong><em>A primeira vez de Aino diante das câmeras</em></span></a>
   <a class="collection magazine-cover" href="https://privacy.com.br/profile/Aino_Lehtonen_" data-out="privacy" data-section="revista-midnight-blue" target="_blank" rel="noopener" aria-label="Midnight Blue: abrir perfil oficial da Aino na Privacy"><img src="assets/capa-4.webp" loading="lazy" decoding="async" width="600" height="820" alt="Capa editorial Midnight Blue"><span class="aino-cover-frame" aria-hidden="true"><svg class="aino-ornaments" viewBox="0 0 1000 1400" preserveAspectRatio="none" aria-hidden="true">
 <g fill="none" stroke="#d9dce2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".96">
 <path d="M18 190V34Q18 18 36 18H190M18 110Q62 110 62 66Q62 34 96 34Q132 34 132 72Q132 98 158 98Q181 98 181 75"/>
