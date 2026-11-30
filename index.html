@@ -662,7 +662,7 @@ footer{background:#14050b;border-top-color:#9a344d77}
  <div class="wrap"><div class="section-head"><div><span class="eyebrow">Escolha sua plataforma</span><h2>Onde me <em>encontrar</em></h2></div><p>Os conteúdos e publicações ficam nas minhas plataformas oficiais. Escolha a que funciona melhor para você.</p></div>
  <div class="platforms">
   <article class="platform"><div class="mark">Fanvue</div><h3 class="serif" style="font-size:1.7rem">Meu perfil internacional</h3><p>Perfil internacional: opção de seguir gratuitamente e acesso a conteúdos pagos conforme as condições mostradas na Fanvue.</p><ul><li>É possível seguir o perfil gratuitamente; conteúdos especiais podem ser pagos</li><li>Assinatura paga anunciada: US$ 11,99/mês (confirme o valor no perfil)</li><li>Plano trimestral com 15% de desconto</li><li>Packs e conteúdos especiais disponíveis no perfil</li></ul></article>
-  <article class="platform"><div class="mark">Privacy</div><h3 class="serif" style="font-size:1.7rem">Minha opção brasileira</h3><p>Uma plataforma brasileira, com opções de pagamento em reais e meios locais.</p><ul><li>Pagamento em reais (R$)</li><li>Pix e cartão, conforme opções da plataforma</li><li>Packs publicados no perfil</li></ul></article>
+  <article class="platform"><div class="mark">Privacy</div><h3 class="serif" style="font-size:1.7rem">Minha opção brasileira</h3><p>Uma plataforma brasileira, com opções de pagamento em reais e meios locais.</p><ul><li>Pagamento em reais (R$)</li><li>Pix e cartão, conforme opções da plataforma</li><li>Consulte o perfil para verificar as coleções disponíveis</li></ul></article>
  </div>
 </div></section>
 <section class="section" id="sobre"><div class="wrap about">
@@ -711,7 +711,18 @@ footer{background:#14050b;border-top-color:#9a344d77}
 <script>
 'use strict';
 const CONFIG={fanvue:'https://www.fanvue.com/aino_lehtonen_6202',privacy:'https://privacy.com.br/profile/Aino_Lehtonen_',utm:{source:'ainophotos',medium:'site'}};
-function trackedUrl(platform,section){const url=new URL(CONFIG[platform]);if(platform==='privacy')return url.toString();url.searchParams.set('utm_source',CONFIG.utm.source);url.searchParams.set('utm_medium',CONFIG.utm.medium);url.searchParams.set('utm_campaign',section||'site');return url.toString()}
+// Preserve the visitor's campaign origin for Fanvue reporting without cookies or third-party trackers.
+// Privacy keeps its canonical destination until query-string support is validated.
+const ENTRY_SOURCE=new URLSearchParams(location.search).get('utm_source');
+const SAFE_ENTRY_SOURCE=ENTRY_SOURCE&&/^[a-z0-9_-]{2,40}$/i.test(ENTRY_SOURCE)?ENTRY_SOURCE.toLowerCase():null;
+function trackedUrl(platform,section){
+ const url=new URL(CONFIG[platform]);
+ if(platform==='privacy')return url.toString();
+ url.searchParams.set('utm_source',SAFE_ENTRY_SOURCE||CONFIG.utm.source);
+ url.searchParams.set('utm_medium',CONFIG.utm.medium);
+ url.searchParams.set('utm_campaign',section||'site');
+ return url.toString();
+}
 document.querySelectorAll('[data-out]').forEach(link=>{const platform=link.dataset.out;if(CONFIG[platform])link.href=trackedUrl(platform,link.dataset.section)});
 const gate=document.getElementById('gate');
 function enterSite(){gate.classList.add('hide');gate.setAttribute('aria-hidden','true');document.body.classList.remove('lock');try{localStorage.setItem('aino18','1')}catch(e){}}
