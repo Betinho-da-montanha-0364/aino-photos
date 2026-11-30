@@ -438,6 +438,32 @@ footer{background:#14050b;border-top-color:#9a344d77}
 .magazine-grid .magazine-cover .aino-cover-calls .aino-call{text-shadow:0 1px 6px #000,0 0 2px #000}
 .magazine-grid .magazine-cover .aino-editorial-info{bottom:12%!important}
 @media(max-width:560px){.magazine-grid .aino-masthead{top:3%!important}.magazine-grid .magazine-cover .aino-cover-topline{top:14.8%!important}.magazine-grid .magazine-cover .aino-cover-calls{width:50%!important}}
+
+/* Pedido 30/11: CAPAS SEM MOLDURA.
+   Mantém o masthead AINO PHOTOS, faixa de volume, fotografia e textos;
+   desativa somente ornamentos metálicos/florais, bordas e seus efeitos.
+   A regra não afeta o Hero ou a seção Sobre. */
+.magazine-grid .magazine-cover,
+.magazine-grid .magazine-cover:hover,
+.magazine-grid .magazine-cover:focus-visible{
+ border:0!important;border-image:none!important;outline:0!important;
+ box-shadow:none!important;border-radius:0!important;
+}
+.magazine-grid .magazine-cover .aino-cover-frame{
+ border:0!important;border-image:none!important;outline:0!important;
+ box-shadow:none!important;background:none!important;background-image:none!important;
+ filter:none!important;
+}
+.magazine-grid .magazine-cover .aino-cover-frame::before,
+.magazine-grid .magazine-cover .aino-cover-frame::after,
+.magazine-grid .magazine-cover .magazine-frame,
+.magazine-grid .magazine-cover .aino-ornaments,
+.magazine-grid .magazine-cover .aino-crown{
+ display:none!important;content:none!important;background:none!important;
+}
+.magazine-grid .magazine-cover>img{
+ border:0!important;outline:0!important;box-shadow:none!important;
+}
 </style>
 </head>
 <body class="lock">
